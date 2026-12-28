@@ -327,3 +327,4 @@ async def get_convergence():
 # Mount the static frontend
 if os.path.exists(frontend_path):
     app.mount("/", StaticFiles(directory=frontend_path, html=True), name="frontend")
+print("hey")
